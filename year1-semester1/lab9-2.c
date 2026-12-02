@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-#define MIN 0
+#define MIN 1
 #define MAX 10
 
 int frequencyCount(int arr[], int length, int target);
