@@ -30,10 +30,10 @@ int my_strcmp(char stringOne[], char stringTwo[]) {
 
     while (stringOne[i] != '\0' && stringTwo[i] != '\0') {
         if (stringOne[i] != stringTwo[i]) {
-            return (unsigned char)stringOne[i] - (unsigned char)stringTwo[i];
+            return stringOne[i] - stringTwo[i];
         }
         i++;
     }
 
-    return (unsigned char)stringOne[i] - (unsigned char)stringTwo[i];
+    return stringOne[i] - stringTwo[i];
 }
